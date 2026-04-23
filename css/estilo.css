@@ -1,0 +1,152 @@
+ /*Sintaxe do CSS*/
+ /*  elemento {propriedade:valor}*/
+ /* RESET CSS */
+ * {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+ }
+
+ body {
+     background-color: burlywood;
+ }
+
+ h1 {
+     color: rgb(61, 46, 46);
+ }
+
+ h2 {
+     background-color: rgb(212, 162, 91);
+     border-radius: 20px;
+     
+ }
+
+ /*Criar regras para alterar a cor de fundo dos blocos header, main e footer */
+ header {
+     /*background-color: darkseagreen;*/
+     /*WIDTH - ALTERA A LARGURA DO ELEMENTO*/
+     width: 100%;
+ }
+
+ main {
+     background-color: rgb(180, 177, 162);
+     width: 80%;
+     margin: 0 auto;
+     border-radius: 20px;
+ }
+
+ footer {
+     background-color: chocolate;
+     width: 100%;
+     text-align: center;
+ }
+
+ h1 {
+     display: inline;
+     font-family: "Comic Neue", cursive;
+     font-weight: 700;
+ }
+
+ img {}
+
+ li {
+     display: inline;
+ }
+
+ nav {
+     background-color: rgb(195, 164, 164);
+     /*TEXT-ALIGN - Alinhamento do texto*/
+     text-align: center;
+ }
+
+ #topo {
+     width: 90%;
+     background-color: rgb(240, 212, 111);
+     text-align: center;
+     margin: 0 auto;
+     /*centraliza os elemento na horizontal*/
+     margin-top: 20px;
+     border-radius: 20px;
+ }
+
+ header {
+     height: 250px;
+ }
+
+ img {
+     border-radius: 50%;   
+ }
+ #prato_dia table {background-image: url(../imagens/images.jfif)}
+ body {
+    background-image: url(../imagens/logo_restaurante.png);
+    background-repeat: no-repeat ;
+    background-size: initial ;
+    background-position: right ;
+    background-attachment: fixed ;
+    font-family: Arial, Helvetica, sans-serif;
+ }
+
+ nav {
+    height: 40px;
+    margin-top: 20px;
+}
+nav ol{
+    padding-top: 10px;
+}
+nav ol li{
+    border-style: solid;
+    padding: 10px;
+    margin-left: 5px;
+    background-color: brown;
+}
+nav a{
+    text-decoration: none;
+    font-size: 18px;
+    color:aliceblue
+}
+nav ol li:hover{
+    background-color: blue;
+    font-size: 20px;
+    border-style: none;
+    border-bottom-style: solid;
+    border-bottom-color: yellow;
+    border-radius: 30px;
+}
+p{
+    border-style: solid;
+    border-radius: 15px;
+    width: 300px;
+    height: 150px;
+    padding-top: 5px;
+    padding-left: 10px;
+    text-align: justify;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    padding-right: 10px;
+    margin-left: 50px;
+}
+footer{
+    p margin-left: 200px;
+}
+footer p{
+    height: 100px;
+    text-align: center;
+    margin-left: 525px
+}
+footer{
+    text-align: ;
+    margin-top: 15px;
+}
+footer div{
+    margin-left: center;
+}
+#prato_dia table {
+    background-image: url(../imagens/images.jfif);
+    background-repeat: no repeat;
+}
+th{
+    color: orange;
+}
+td{
+    color: yellow;
+}
